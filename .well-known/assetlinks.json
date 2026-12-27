@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.stilling.keyboardtuner",
+      "sha256_cert_fingerprints": [
+        "DC:DE:D2:B5:9D:EE:FD:3F:C6:F0:84:F1:30:68:17:52:22:BB:95:EF:42:B1:B5:D2:8B:C7:9E:E6:C1:86:FD:19"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.stilling.keyboardtuner.beta",
+      "sha256_cert_fingerprints": [
+        "C2:FA:FF:7A:1C:0C:C6:73:ED:BE:D4:08:6C:90:70:CB:93:79:EA:F9:79:FD:C7:CE:2C:D1:4E:D3:C3:8C:1F:15"
+      ]
+    }
+  }
+]
